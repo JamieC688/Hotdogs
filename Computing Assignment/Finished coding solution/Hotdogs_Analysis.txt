@@ -1,0 +1,15 @@
+Most Productive Vendor: Dolly Dogs (DD_056)
+Total Weeks Worked: 8
+
+Vendor with the Least Ketchup Usage: Dolly Dogs (DD_056)
+Total Ketchup Used: 17 Litres
+
+Vendor: Dolly Dogs (DD_056)
+Total Vegan Hotdogs: 480
+Total Meat Hotdogs: 1150
+Vegan Hotdogs vs Meat Hotdogs: 480 : 1150
+
+Vendor: Korner Kart (KK_745)
+Total Vegan Hotdogs: 540
+Total Meat Hotdogs: 1210
+Vegan Hotdogs vs Meat Hotdogs: 540 : 1210
